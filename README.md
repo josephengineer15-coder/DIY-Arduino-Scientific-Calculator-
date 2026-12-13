@@ -30,13 +30,13 @@ Jumper Wires| Circuit connections
 - Arduino C/C++
 - Arduino IDE / ArduinoDroid
 - U8g2 OLED Library
-- Keypad Library
+- Keypad
 
   ## 🎥 Project Demonstration
 
-Watch the calculator in action:
+[![Watch the Arduino Scientific Calculator](https://img.youtube.com/vi/https://youtu.be/xfGWWGNZNpQ?si=tSpQ7J9wlOc0v8vb/maxresdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
 
-[Click here to watch the demonstration](https://youtu.be/xfGWWGNZNpQ?si=QbgMHp76qUrlAs7f)
+*Click the image above to watch the full demonstration.*
 
 ⚙️ How It Works
 
