@@ -32,6 +32,12 @@ Jumper Wires| Circuit connections
 - U8g2 OLED Library
 - Keypad Library
 
+  ## 🎥 Project Demonstration
+
+Watch the calculator in action:
+
+[Click here to watch the demonstration](https://youtu.be/xfGWWGNZNpQ?si=QbgMHp76qUrlAs7f)
+
 ⚙️ How It Works
 
 The Arduino Uno processes the user's keypad inputs, performs the requested calculations and displays the results on the OLED screen.
